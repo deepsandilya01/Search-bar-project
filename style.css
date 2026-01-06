@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+.hidden {
+  display: none;
+}
+
+.navigation {
+  position: sticky;
+  top: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 25px;
+  background: #000;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+}
+
+.inputcontainer {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background: #e5e5e5;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.input {
+  position: relative;
+  width: 100%;
+}
+
+#searchinput {
+  width: 100%;
+  padding: 12px 18px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-weight: 600;
+}
+
+.close-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #555;
+  display: none;
+}
+
+#searchinput:focus + .close-icon {
+  display: block;
+}
+
+.filter-btn {
+  padding: 0 18px;
+  border: none;
+  border-left: 2px solid #ccc;
+  background: transparent;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.searchdata {
+  position: absolute;
+  top: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 95%;
+  background: #fff;
+  color: #000;
+  border-radius: 12px;
+  z-index: 400;
+}
+
+.searchdata .res {
+  padding: 12px 18px;
+  cursor: pointer;
+}
+
+.searchdata .res:hover {
+  background: #f2f2f2;
+}
+
+.iconsnpic {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.iconsnpic i {
+  font-size: 22px;
+  color: #aaa;
+}
+
+.pic {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pic img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 100;
+}
+
+.container {
+  padding: 3vh 20px;
+  columns: 6;
+  column-gap: 20px;
+}
+
+.box {
+  margin-bottom: 15px;
+  break-inside: avoid;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.box img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.box img:hover {
+  transform: scale(1.03);
+}
+
+.caption {
+  padding: 6px;
+  font-size: 14px;
+}
+
+@media (max-width: 1400px) {
+  .container {
+    columns: 5;
+  }
+}
+
+@media (max-width: 1200px) {
+  .container {
+    columns: 4;
+  }
+}
+
+@media (max-width: 900px) {
+  .container {
+    columns: 3;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    columns: 2;
+  }
+}
+
+@media (max-width: 400px) {
+  .container {
+    columns: 1;
+  }
+}
